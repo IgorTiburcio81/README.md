@@ -2,8 +2,8 @@
 
 # Igor Tiburcio
 
-### Engenheiro de Dados | End-to-End Pipelines | Ensino de Engenharia de Dados
-
+### Engenheiro de Dados | Python · SQL · Apache Spark · OCI · GCP · Airflow · dbt
+#### Arquitetura de Dados em Nuvem · Pipelines End-to-End · Comunidade & Open Source
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-tiburcio/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/IgorTiburcio81/README.md)
 
 </div>
@@ -12,8 +12,9 @@
 
 ## 👨‍💻 Sobre mim
 
-Engenheiro de Dados com experiência em ambientes de alto volume, migração de dados e construção de pipelines escaláveis em cloud. Combino engenharia de dados robusta com background em modelagem estatística e inteligência geográfica — uma perspectiva única que me permite conectar infraestrutura de dados a decisões de negócio.
+Engenheiro de Dados com experiência na construção de arquiteturas escaláveis em nuvem, modernização de Data Warehouses e pipelines de alto volume. Atuo em projetos estratégicos de migração de dados (~1 PB) utilizando **Apache Spark (PySpark)** e **SQL**, implementando estratégias de convivência multi-cloud entre **Oracle Cloud Infrastructure (OCI AI Data Platform)** e **Google BigQuery** com **Change Data Feed (CDF)**, além de testes unitários, governança e conformidade com a LGPD.
 
+No dia a dia de engenharia, estruturo ambientes analíticos sob arquitetura **Medalhão** e modelagem dimensional (**Star Schema**), trabalhando com **Python**, **Apache Airflow**, **dbt**, **Docker**, **Databricks**, **DuckDB** e **Terraform** para ingestão, transformação, orquestração e infraestrutura como código. Também sou co-criador do **Nimbus** — plataforma open source de monitoramento ambiental e alertas climáticos — e mantenho repositórios abertos e grupos de estudo voltados à comunidade de Engenharia de Dados.
 ---
 
 ## 🛠 Tech Stack
@@ -62,19 +63,19 @@ O **Nimbus** é uma iniciativa open source que estamos construindo para entregar
 
 **Engenheiro de Dados** — Simbiox · _Jun 2026 – Presente_
 
->Projetos de migração de dados e arquitetura cloud. Atua com Python, SQL e Apache Spark, aplicando testes unitários, boas práticas de engenharia e governança de dados — incluindo anonimização e mascaramento conforme diretrizes de privacidade. Stack centrada em OCI (Oracle Cloud Infrastructure), com uso de Oracle AI Database e OCI AI Data Platform para conectar pipelines a iniciativas de IA. 
+> Atuação em projeto estratégico de migração de aproximadamente 1 petabyte de dados para uma das maiores empresas do setor de seguros. Desenvolvimento de pipelines distribuídos com **Python**, **Apache Spark (PySpark)** e **SQL**, implementando a estratégia de convivência multi-cloud entre **Oracle Cloud Infrastructure (OCI AI Data Platform)** e **Google BigQuery** com **Change Data Feed (CDF)** para ingestão incremental e otimizada. Aplicação de testes unitários, estruturação de ativos no **Oracle AI Database** para iniciativas de IA e rotinas de anonimização e mascaramento de dados em conformidade com a LGPD sob metodologias ágeis (**Scrum**).
 
 **Engenheiro de Dados** — Grau Educacional · _Jan 2026 – Jun 2026_
 
-> Estruturação e evolução do ambiente analítico com foco em performance. Orquestração de pipelines com Python, Airflow e dbt; otimização de DAGs com redução de até **30% no tempo de execução**; migração de dados do ERP Sankhya (Oracle) para PostgreSQL via APIs.
+> Construção de pipelines end-to-end integrando o ERP Sankhya, bancos transacionais (**Oracle**, **SQL Server** e **MySQL**) e APIs externas ao ambiente analítico em **PostgreSQL**, além de liderar a migração do Data Warehouse para o **GCP** (**BigQuery** e **GCS**) sob arquitetura **Medalhão** e camada Gold em **Star Schema** para consumo no **Power BI**. Orquestração com **Apache Airflow**, transformações, testes automatizados e linhagem com **dbt (dbt Tests)** e **Docker**. Resultados: redução de até **30% no tempo de execução** de fluxos críticos, queda de **50% nos erros de pipelines** no Airflow e evolução de indicadores para granularidade diária.
 
-**Engenheiro de Dados Trainee** — IBPAD · _Set 2025 – Jan 2026_
+**Engenheiro de Dados** — IBPAD · _Set 2025 – Jan 2026_
 
-> Arquitetura de dados em GCP (GCS + BigQuery) no padrão Medallion e modelagem em estrela para CRM e métricas de campanhas. Pipelines em Databricks (PySpark) e Airflow.
+> Atuação em projetos de mídia, performance e CRM para um grande cliente do setor de cosméticos, estruturando a arquitetura de dados no **GCP** (**GCS** + **BigQuery**) no padrão **Medalhão** e modelagem **Star Schema**. Desenvolvimento de pipelines orquestrados em **Apache Airflow** (**Docker**) e processamento distribuído de grandes volumes em **Databricks (PySpark)** e **SQL** para otimização de análises de campanhas.
 
 **Pesquisador — Análise de Dados** — Laboratório SERGEO/UFPE · _Ago 2022 – Dez 2025_
 
-> Integração de engenharia de dados, estatística e inteligência geográfica em projetos de adaptação climática no semiárido, em parceria com a Agência Pernambucana de Águas e Clima (APAC).
+> Integração de engenharia de dados, estatística e inteligência geográfica em projetos de adaptação climática no semiárido pernambucano, em parceria com a Agência Pernambucana de Águas e Clima (APAC). Ingestão, tratamento e modelagem de séries temporais climatológicas e hidrológicas (1961–presente) com **Python**, **R**, **SQL**, **ARIMA/SARIMA** e geoprocessamento (**QGIS** e **ERDAS**).
 
 ---
 
