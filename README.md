@@ -15,6 +15,7 @@
 Engenheiro de Dados com experiência na construção de arquiteturas escaláveis em nuvem, modernização de Data Warehouses e pipelines de alto volume. Atuo em projetos estratégicos de migração de dados (~1 PB) utilizando **Apache Spark (PySpark)** e **SQL**, implementando estratégias de convivência multi-cloud entre **Oracle Cloud Infrastructure (OCI AI Data Platform)** e **Google BigQuery** com **Change Data Feed (CDF)**, além de testes unitários, governança e conformidade com a LGPD.
 
 No dia a dia de engenharia, estruturo ambientes analíticos sob arquitetura **Medalhão** e modelagem dimensional (**Star Schema**), trabalhando com **Python**, **Apache Airflow**, **dbt**, **Docker**, **Databricks**, **DuckDB** e **Terraform** para ingestão, transformação, orquestração e infraestrutura como código. Também sou co-criador do **Nimbus** — plataforma open source de monitoramento ambiental e alertas climáticos — e mantenho repositórios abertos e grupos de estudo voltados à comunidade de Engenharia de Dados.
+
 ---
 
 ## 🛠 Tech Stack
